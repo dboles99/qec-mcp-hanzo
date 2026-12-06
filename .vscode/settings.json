@@ -2,5 +2,6 @@
   "hanzo.mcp.enabled": true,
   "hanzo.mcp.allowedPaths": [
     "G:\\tmp\\hanzo-builds\\qec-mcp-vscode\\"
-  ]
+  ],
+  "hanzo.llm.hanzo.model": "zen6-coder"
 }
